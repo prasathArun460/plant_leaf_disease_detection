@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Admin - Manage Data{% endblock %}
+
+{% block content %}
+<div class="page-container glass-panel">
+    <h1>Manage Plant Data</h1>
+    <p class="subtitle">Add more information about plant diseases and fertilizers.</p>
+    
+    <div class="admin-grid">
+        <form action="{{ url_for('add_entry') }}" method="POST" enctype="multipart/form-data" class="admin-form">
+            <h2>Add New Entry</h2>
+            
+            <div class="form-group">
+                <label>Entry Type</label>
+                <select name="type">
+                    <option value="disease">Plant Disease</option>
+                    <option value="fertilizer">Fertilizer</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Name (e.g., Wilt Disease)" required>
+            </div>
+            
+            <div class="form-group">
+                <textarea name="description" placeholder="Description or Symptoms" rows="4" required></textarea>
+            </div>
+            
+            <h3>Add Image</h3>
+            <div class="custom-file-upload" onclick="document.getElementById('file-input').click()">
+                <i class="fas fa-cloud-upload-alt fa-2x"></i>
+                <span>Choose Image File</span>
+                <input type="file" id="file-input" name="image">
+            </div>
+
+            <button type="submit" class="cta-button" style="margin-top: 2rem; width: 100%;">Post Content</button>
+        </form>
+    </div>
+</div>
+
+<style>
+    .admin-form { text-align: left; max-width: 600px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .form-group label { font-weight: 600; color: var(--accent-emerald); }
+    .form-group input, .form-group select, .form-group textarea {
+        padding: 1rem; border-radius: 10px; border: 1px solid var(--glass-border); 
+        background: rgba(0,0,0,0.5); color: #fff; font-family: inherit;
+    }
+</style>
+{% endblock %}

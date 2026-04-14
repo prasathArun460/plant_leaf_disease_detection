@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block title %}{{ disease.name }} - Plant Disease Details{% endblock %}
+
+{% block content %}
+<div class="page-container glass-panel">
+    <div class="back-link">
+        <a href="{{ url_for('home') }}"><i class="fas fa-arrow-left"></i> Back to Home</a>
+    </div>
+    
+    <div class="disease-detail-header">
+        <h1>{{ disease.name }}</h1>
+        <div class="accuracy-badge">Accuracy: {{ disease.accuracy }}</div>
+    </div>
+
+    <div class="detail-grid">
+        <div class="image-preview">
+            <i class="fas fa-leaf fa-8x" style="color: var(--accent-emerald);"></i>
+        </div>
+        <div class="info-side">
+            <div class="info-section">
+                <h3><i class="fas fa-microscope"></i> Causes</h3>
+                <p>{{ disease.causes }}</p>
+            </div>
+            <div class="info-section">
+                <h3><i class="fas fa-notes-medical"></i> Symptoms</h3>
+                <p>{{ disease.symptoms }}</p>
+            </div>
+            <div class="info-section">
+                <h3><i class="fas fa-pills"></i> Treatment</h3>
+                <p>{{ disease.treatment }}</p>
+            </div>
+            <div class="info-section">
+                <h3><i class="fas fa-shield-alt"></i> Prevention</h3>
+                <p>{{ disease.prevention }}</p>
+            </div>
+            
+            {% if disease.recommended_fertilizer_id %}
+            <div class="info-section">
+                <h3><i class="fas fa-flask"></i> Recommended Fertilizer</h3>
+                <a href="{{ url_for('fertilizer_detail', fert_id=disease.recommended_fertilizer_id) }}" class="btn-outline" style="display:inline-block; margin-top:0.5rem;">View Recommended Fertilizer</a>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<style>
+    .back-link { text-align: left; margin-bottom: 2rem; }
+    .back-link a { color: var(--text-secondary); text-decoration: none; font-weight: 600; }
+    .back-link a:hover { color: var(--accent-emerald); }
+    .disease-detail-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+    .info-section { margin-bottom: 2rem; }
+    .info-section h3 { color: var(--accent-emerald); margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
+</style>
+{% endblock %}

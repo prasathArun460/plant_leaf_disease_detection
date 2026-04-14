@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Plant Health{% endblock %}
+
+{% block content %}
+<section class="hero-section" style="background-image: url('{{ url_for('static', filename='images/light_hero.png') }}?v=2');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">Protect Your Garden with AI</h1>
+        <p class="hero-subtitle">Identify diseases and find the best fertilizers for your plants.</p>
+        <div class="search-container">
+            <input type="text" id="main-search" class="global-search" placeholder="Search for diseases, medicines, or fertilizers..." onkeyup="handleSearch(this.value)">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+            <div id="search-results" class="search-results-dropdown"></div>
+        </div>
+    </div>
+</section>
+
+<section class="disease-showcase">
+    <div class="section-header">
+        <h2>Common Plant Diseases</h2>
+        <p>Click on any disease to see detailed diagnosis and treatment.</p>
+    </div>
+    <div class="disease-grid">
+        {% for id, details in diseases.items() %}
+        <a href="{{ url_for('disease_detail', disease_id=id) }}" class="disease-card-link">
+            <div class="disease-card">
+                <div class="card-img-placeholder">
+                    <i class="fas fa-leaf fa-3x"></i>
+                </div>
+                <h3>{{ details.name }}</h3>
+                <p>{{ details.symptoms[:80] }}...</p>
+                <span class="learn-more">Learn More <i class="fas fa-arrow-right"></i></span>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</section>
+
+<script>
+    async function handleSearch(query) {
+        const resultsDiv = document.getElementById('search-results');
+        if (query.length < 2) {
+            resultsDiv.style.display = 'none';
+            return;
+        }
+        
+        try {
+            const response = await fetch(`/api/search?q=${query}`);
+            const data = await response.json();
+            
+            if (data.length > 0) {
+                resultsDiv.innerHTML = data.map(item => `
+                    <a href="${item.type === 'Disease' ? '/disease/' + item.id : '/fertilizer/' + item.id}" class="search-result-item">
+                        <span class="result-name">${item.name}</span>
+                        <span class="result-type">${item.type}</span>
+                    </a>
+                `).join('');
+                resultsDiv.style.display = 'block';
+            } else {
+                resultsDiv.innerHTML = '<div class="search-result-item">No results found</div>';
+                resultsDiv.style.display = 'block';
+            }
+        } catch (err) {
+            console.error('Search error:', err);
+        }
+    }
+
+    // Close search results when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.search-container')) {
+            document.getElementById('search-results').style.display = 'none';
+        }
+    });
+</script>
+
+<style>
+    .hero-title { font-size: 3.5rem; font-weight: 800; margin-bottom: 1rem; color: var(--text-primary); }
+    .hero-subtitle { font-size: 1.2rem; color: var(--text-secondary); margin-bottom: 2rem; }
+    .section-header { margin-bottom: 3rem; }
+    .section-header h2 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    .disease-card-link { text-decoration: none; color: inherit; }
+    .learn-more { color: var(--accent-emerald); font-weight: 600; margin-top: 1rem; display: block; font-size: 0.9rem; }
+    
+    .search-results-dropdown {
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--glass-bg); backdrop-filter: blur(20px);
+        border: 1px solid var(--glass-border); border-radius: 15px;
+        margin-top: 0.5rem; display: none; z-index: 100;
+        max-height: 300px; overflow-y: auto; text-align: left;
+    }
+    .search-result-item {
+        display: flex; justify-content: space-between; align-items: center;
+        padding: 1rem 1.5rem; border-bottom: 1px solid var(--glass-border);
+        text-decoration: none; color: var(--text-primary); transition: background 0.3s;
+    }
+    .search-result-item:hover { background: rgba(255,255,255,0.1); }
+    .result-type { font-size: 0.8rem; background: var(--accent-glow); padding: 0.2rem 0.6rem; border-radius: 10px; color: var(--accent-emerald); }
+</style>
+{% endblock %}

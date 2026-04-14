@@ -1,0 +1,554 @@
+{
+  "diseases": {
+    "apple_scab": {
+      "name": "Apple Scab",
+      "accuracy": "94.5%",
+      "causes": "Fungus (Venturia inaequalis). Thrives in cool, wet spring weather.",
+      "symptoms": "Dark, scabby lesions on leaves and fruit. Leaves may twist or pucker.",
+      "treatment": "Apply fungicides like captan or myclobutanil.",
+      "prevention": "Rake and destroy fallen leaves. Prune to improve air circulation.",
+      "recommended_fertilizer_id": "f_01",
+      "image": "apple_scab.jpg"
+    },
+    "tomato_blight": {
+      "name": "Early Blight (Tomato)",
+      "accuracy": "97.2%",
+      "causes": "Fungus (Alternaria solani). Favored by warm temperatures and high humidity.",
+      "symptoms": "Brown spots with concentric rings on lower leaves. Yellowing of surrounding tissue.",
+      "treatment": "Remove affected leaves and apply copper-based fungicide.",
+      "prevention": "Crop rotation, avoid overhead watering, mulch around base.",
+      "recommended_fertilizer_id": "f_02",
+      "image": "tomato_blight.jpg"
+    },
+    "powdery_mildew": {
+      "name": "Powdery Mildew",
+      "accuracy": "95.1%",
+      "causes": "Various fungi. Favored by high humidity and moderate temperatures.",
+      "symptoms": "White, powdery spots on leaves, stems, and flowers. Leaves may yellow and drop.",
+      "treatment": "Use sulfur-based fungicides or neem oil.",
+      "prevention": "Improve air circulation, use resistant varieties, avoid overhead watering.",
+      "recommended_fertilizer_id": "f_03",
+      "image": "powdery_mildew.jpg"
+    },
+    "leaf_rust": {
+      "name": "Leaf Rust",
+      "accuracy": "93.8%",
+      "causes": "Puccinia fungi. Spreads via wind and water splashes.",
+      "symptoms": "Small, orange, yellow, or brown pustules on the underside of leaves.",
+      "treatment": "Apply fungicides containing tebuconazole or myclobutanil.",
+      "prevention": "Avoid wetting foliage, remove infected plants, and use resistant cultivars.",
+      "recommended_fertilizer_id": "f_04",
+      "image": "leaf_rust.jpg"
+    },
+    "black_spot": {
+      "name": "Black Spot (Rose)",
+      "accuracy": "96.4%",
+      "causes": "Diplocarpon rosae fungus. Spreads in wet conditions.",
+      "symptoms": "Circular black spots on leaves, often surrounded by yellow halos.",
+      "treatment": "Remove infected leaves and apply fungicides like triforine.",
+      "prevention": "Water at the base, prune for airflow, and clean up fallen leaves.",
+      "recommended_fertilizer_id": "f_05",
+      "image": "black_spot.jpg"
+    },
+    "citrus_canker": {
+      "name": "Citrus Canker",
+      "accuracy": "92.9%",
+      "causes": "Bacterium (Xanthomonas citri). Spread by wind-driven rain and equipment.",
+      "symptoms": "Raised, corky lesions on leaves, twigs, and fruit, often with a yellow halo.",
+      "treatment": "Copper-based sprays can help prevent spread, but infected trees often need removal.",
+      "prevention": "Use clean nursery stock and windbreaks to reduce rain spread.",
+      "recommended_fertilizer_id": "f_01",
+      "image": "citrus_canker.jpg"
+    },
+    "potato_late_blight": {
+      "name": "Potato Late Blight",
+      "accuracy": "86.6%",
+      "causes": "Fungus (Phytophthora infestans). Thrives in cool, moist conditions.",
+      "symptoms": "Dark water-soaked spots on leaves and stems, white fungal growth.",
+      "treatment": "Apply fungicides like chlorothalonil or mancozeb.",
+      "prevention": "Use certified disease-free seed potatoes, destroy cull piles.",
+      "recommended_fertilizer_id": "f_02",
+      "image": "default_leaf.jpg"
+    },
+    "corn_smut": {
+      "name": "Corn Smut",
+      "accuracy": "92.6%",
+      "causes": "Fungus (Ustilago maydis). Widespread in dry, warm areas.",
+      "symptoms": "Large, fleshy galls on ears, stems, or leaves starting white and turning black.",
+      "treatment": "Remove galls before they burst.",
+      "prevention": "Plant resistant varieties, avoid physical damage to plants.",
+      "recommended_fertilizer_id": "f_56",
+      "image": "default_leaf.jpg"
+    },
+    "grape_black_rot": {
+      "name": "Grape Black Rot",
+      "accuracy": "89.6%",
+      "causes": "Fungus (Guignardia bidwellii). Spreads in warm, wet weather.",
+      "symptoms": "Light brown spots on leaves, rotting black mummified grapes.",
+      "treatment": "Apply protective fungicides like myclobutanil.",
+      "prevention": "Prune for airflow, remove mummified fruit, apply dormant spray.",
+      "recommended_fertilizer_id": "f_60",
+      "image": "default_leaf.jpg"
+    },
+    "peach_leaf_curl": {
+      "name": "Peach Leaf Curl",
+      "accuracy": "93.0%",
+      "causes": "Fungus (Taphrina deformans). Infects buds in cool, wet spring.",
+      "symptoms": "Reddish, thickened, heavily distorted puckered leaves.",
+      "treatment": "Dormant copper or lime-sulfur spray before bud swell.",
+      "prevention": "Apply fungicide in late autumn or early spring.",
+      "recommended_fertilizer_id": "f_58",
+      "image": "default_leaf.jpg"
+    },
+    "strawberry_gray_mold": {
+      "name": "Strawberry Gray Mold",
+      "accuracy": "90.6%",
+      "causes": "Fungus (Botrytis cinerea). High humidity and low temperatures.",
+      "symptoms": "Fuzzy gray mold on rotting fruit and flowers.",
+      "treatment": "Remove affected fruit, apply captan or fenhexamid.",
+      "prevention": "Space plants for airflow, use straw mulch, avoid overhead watering.",
+      "recommended_fertilizer_id": "f_60",
+      "image": "default_leaf.jpg"
+    },
+    "cherry_brown_rot": {
+      "name": "Cherry Brown Rot",
+      "accuracy": "86.0%",
+      "causes": "Fungus (Monilinia fructicola). Rainy, warm weather during bloom.",
+      "symptoms": "Blossom blight, brown rotting fruit with gray tufts of spores.",
+      "treatment": "Fungicide sprays starting at early bloom.",
+      "prevention": "Remove mummified fruit, prune out infected twigs.",
+      "recommended_fertilizer_id": "f_56",
+      "image": "default_leaf.jpg"
+    },
+    "bacterial_spot_pepper_tomato": {
+      "name": "Bacterial Spot (Pepper/Tomato)",
+      "accuracy": "98.6%",
+      "causes": "Bacterium (Xanthomonas spp.). Splashing rain and high humidity.",
+      "symptoms": "Small water-soaked spots turning black on leaves, raised scabs on fruit.",
+      "treatment": "Copper sprays can slow the spread.",
+      "prevention": "Use disease-free seeds, avoid overhead watering, crop rotation.",
+      "recommended_fertilizer_id": "f_57",
+      "image": "default_leaf.jpg"
+    },
+    "downy_mildew": {
+      "name": "Downy Mildew",
+      "accuracy": "97.8%",
+      "causes": "Oomycete. Cool, wet, humid conditions.",
+      "symptoms": "Yellow spots on top of leaves, purplish fuzz on the underside.",
+      "treatment": "Apply specific oomycete-targeted fungicides.",
+      "prevention": "Improve drainage, reduce humidity, space plants properly.",
+      "recommended_fertilizer_id": "f_57",
+      "image": "default_leaf.jpg"
+    },
+    "fusarium_wilt": {
+      "name": "Fusarium Wilt",
+      "accuracy": "92.7%",
+      "causes": "Fungus (Fusarium oxysporum). Soil-borne pathogen.",
+      "symptoms": "Yellowing and wilting of leaves starting from the bottom, brown vascular tissue.",
+      "treatment": "No chemical cure; soil solarization.",
+      "prevention": "Plant resistant varieties (VFN tomatoes), long crop rotations.",
+      "recommended_fertilizer_id": "f_60",
+      "image": "default_leaf.jpg"
+    },
+    "verticillium_wilt": {
+      "name": "Verticillium Wilt",
+      "accuracy": "94.7%",
+      "causes": "Fungus (Verticillium dahliae). Cool soil temperatures.",
+      "symptoms": "V-shaped yellowing on leaf margins, wilting, stunting.",
+      "treatment": "No chemical control available.",
+      "prevention": "Use resistant varieties, solarize soil.",
+      "recommended_fertilizer_id": "f_58",
+      "image": "default_leaf.jpg"
+    },
+    "anthracnose": {
+      "name": "Anthracnose",
+      "accuracy": "88.1%",
+      "causes": "Fungi (Colletotrichum spp.). Warm, wet weather.",
+      "symptoms": "Sunken, dark lesions on fruit, stems, and leaves.",
+      "treatment": "Apply copper or chlorothalonil fungicides.",
+      "prevention": "Crop rotation, use disease-free seed, avoid overhead watering.",
+      "recommended_fertilizer_id": "f_57",
+      "image": "default_leaf.jpg"
+    },
+    "fire_blight_apple_pear": {
+      "name": "Fire Blight (Apple/Pear)",
+      "accuracy": "87.6%",
+      "causes": "Bacterium (Erwinia amylovora). Warm, rainy spring weather.",
+      "symptoms": "Stems and leaves wilt, turning black as if scorched by fire. Shepherd's crook appearance.",
+      "treatment": "Prune infected branches well below the canker, use streptomycin during bloom.",
+      "prevention": "Avoid excess nitrogen, plant resistant varieties.",
+      "recommended_fertilizer_id": "f_01",
+      "image": "default_leaf.jpg"
+    },
+    "clubroot_cabbage_broccoli": {
+      "name": "Clubroot (Cabbage/Broccoli)",
+      "accuracy": "90.9%",
+      "causes": "Plasmodiophora brassicae. Acidic, poorly drained soils.",
+      "symptoms": "Stunted growth, yellowing, massively swollen and distorted roots.",
+      "treatment": "No chemical cure.",
+      "prevention": "Raise soil pH with lime, ensure good drainage, long crop rotation.",
+      "recommended_fertilizer_id": "f_56",
+      "image": "default_leaf.jpg"
+    },
+    "root_knot_nematodes": {
+      "name": "Root Knot Nematodes",
+      "accuracy": "92.9%",
+      "causes": "Microscopic roundworms (Meloidogyne spp.). Warm, sandy soils.",
+      "symptoms": "Stunting, wilting, massive galls or knots on the root system.",
+      "treatment": "Nematicides or soil solarization.",
+      "prevention": "Marigold cover crops, resistant varieties, crop rotation.",
+      "recommended_fertilizer_id": "f_05",
+      "image": "default_leaf.jpg"
+    },
+    "septoria_leaf_spot": {
+      "name": "Septoria Leaf Spot",
+      "accuracy": "96.2%",
+      "causes": "Fungus (Septoria lycopersici). High humidity.",
+      "symptoms": "Small circular spots with dark borders and gray centers on lower leaves.",
+      "treatment": "Copper or chlorothalonil fungicides.",
+      "prevention": "Mulch to prevent soil splash, avoid overhead watering.",
+      "recommended_fertilizer_id": "f_02",
+      "image": "default_leaf.jpg"
+    },
+    "cucumber_mosaic_virus": {
+      "name": "Cucumber Mosaic Virus",
+      "accuracy": "85.4%",
+      "causes": "Virus (CMV). Transmitted by aphids.",
+      "symptoms": "Stunting, mottled/mosaic patterns on leaves, distorted fruit.",
+      "treatment": "No cure; remove and destroy infected plants.",
+      "prevention": "Control aphid populations, control weeds, use reflective mulch.",
+      "recommended_fertilizer_id": "f_61",
+      "image": "default_leaf.jpg"
+    },
+    "tomato_spotted_wilt_virus": {
+      "name": "Tomato Spotted Wilt Virus",
+      "accuracy": "97.6%",
+      "causes": "Virus (TSWV). Transmitted by thrips.",
+      "symptoms": "Bronzing of young leaves, dark spots, ring spots on fruit.",
+      "treatment": "No cure; destroy plants.",
+      "prevention": "Control thrips, manage weeds, plant resistant varieties.",
+      "recommended_fertilizer_id": "f_61",
+      "image": "default_leaf.jpg"
+    },
+    "onion_white_rot": {
+      "name": "Onion White Rot",
+      "accuracy": "99.1%",
+      "causes": "Fungus (Sclerotium cepivorum). Cool, moist soil.",
+      "symptoms": "Yellowing of leaves, fluffy white fungal growth on bulb base.",
+      "treatment": "Fungicides applied at planting.",
+      "prevention": "Strict sanitation, avoid planting in infected soil.",
+      "recommended_fertilizer_id": "f_58",
+      "image": "default_leaf.jpg"
+    },
+    "boxwood_blight": {
+      "name": "Boxwood Blight",
+      "accuracy": "90.9%",
+      "causes": "Fungus (Calonectria pseudonaviculata). Warm, humid conditions.",
+      "symptoms": "Dark leaf spots, rapid defoliation, black streaks on stems.",
+      "treatment": "Apply protectant fungicides like chlorothalonil.",
+      "prevention": "Avoid overhead irrigation, quarantine new plants.",
+      "recommended_fertilizer_id": "f_62",
+      "image": "default_leaf.jpg"
+    },
+    "cedar_apple_rust": {
+      "name": "Cedar Apple Rust",
+      "accuracy": "93.0%",
+      "causes": "Fungus (Gymnosporangium). Requires juniper and apple hosts.",
+      "symptoms": "Yellow/orange spots on apple leaves, gelatinous orange galls on junipers.",
+      "treatment": "Apply fungicides to apples in spring.",
+      "prevention": "Remove nearby junipers, plant resistant apple varieties.",
+      "recommended_fertilizer_id": "f_01",
+      "image": "default_leaf.jpg"
+    },
+    "oats_mosaic_virus": {
+      "name": "Oats Mosaic Virus",
+      "accuracy": "90.2%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting oats crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized mosaic virus characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_43",
+      "image": "default_leaf.jpg"
+    },
+    "barley_smut": {
+      "name": "Barley Smut",
+      "accuracy": "97.0%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting barley crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized smut characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_52",
+      "image": "default_leaf.jpg"
+    },
+    "barley_gall": {
+      "name": "Barley Gall",
+      "accuracy": "94.1%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting barley crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized gall characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_58",
+      "image": "default_leaf.jpg"
+    },
+    "rye_yellows": {
+      "name": "Rye Yellows",
+      "accuracy": "86.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rye crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized yellows characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_60",
+      "image": "default_leaf.jpg"
+    },
+    "sorghum_canker": {
+      "name": "Sorghum Canker",
+      "accuracy": "95.2%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sorghum crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized canker characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_32",
+      "image": "default_leaf.jpg"
+    },
+    "sunflower_canker": {
+      "name": "Sunflower Canker",
+      "accuracy": "85.3%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sunflower crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized canker characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_28",
+      "image": "default_leaf.jpg"
+    },
+    "rice_blight": {
+      "name": "Rice Blight",
+      "accuracy": "93.6%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rice crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized blight characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_15",
+      "image": "default_leaf.jpg"
+    },
+    "rice_rot": {
+      "name": "Rice Rot",
+      "accuracy": "90.1%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rice crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized rot characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_06",
+      "image": "default_leaf.jpg"
+    },
+    "sugarcane_blight": {
+      "name": "Sugarcane Blight",
+      "accuracy": "89.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sugarcane crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized blight characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_58",
+      "image": "default_leaf.jpg"
+    },
+    "peanut_rust": {
+      "name": "Peanut Rust",
+      "accuracy": "90.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting peanut crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized rust characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_56",
+      "image": "default_leaf.jpg"
+    },
+    "cotton_canker": {
+      "name": "Cotton Canker",
+      "accuracy": "97.4%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting cotton crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized canker characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_12",
+      "image": "default_leaf.jpg"
+    },
+    "tea_dieback": {
+      "name": "Tea Dieback",
+      "accuracy": "89.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting tea crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_18",
+      "image": "default_leaf.jpg"
+    },
+    "tobacco_canker": {
+      "name": "Tobacco Canker",
+      "accuracy": "95.7%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting tobacco crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized canker characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_47",
+      "image": "default_leaf.jpg"
+    },
+    "tobacco_blight": {
+      "name": "Tobacco Blight",
+      "accuracy": "88.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting tobacco crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized blight characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_18",
+      "image": "default_leaf.jpg"
+    },
+    "alfalfa_wilt": {
+      "name": "Alfalfa Wilt",
+      "accuracy": "97.4%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting alfalfa crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized wilt characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_19",
+      "image": "default_leaf.jpg"
+    },
+    "sunflower_dieback": {
+      "name": "Sunflower Dieback",
+      "accuracy": "89.6%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sunflower crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_21",
+      "image": "default_leaf.jpg"
+    },
+    "tea_canker": {
+      "name": "Tea Canker",
+      "accuracy": "96.0%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting tea crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized canker characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_27",
+      "image": "default_leaf.jpg"
+    },
+    "coffee_mosaic_virus": {
+      "name": "Coffee Mosaic Virus",
+      "accuracy": "94.4%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting coffee crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized mosaic virus characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_21",
+      "image": "default_leaf.jpg"
+    },
+    "alfalfa_dieback": {
+      "name": "Alfalfa Dieback",
+      "accuracy": "95.5%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting alfalfa crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_55",
+      "image": "default_leaf.jpg"
+    },
+    "sorghum_yellows": {
+      "name": "Sorghum Yellows",
+      "accuracy": "91.9%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sorghum crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized yellows characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_18",
+      "image": "default_leaf.jpg"
+    },
+    "rice_scab": {
+      "name": "Rice Scab",
+      "accuracy": "97.0%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rice crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized scab characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_45",
+      "image": "default_leaf.jpg"
+    },
+    "peanut_dieback": {
+      "name": "Peanut Dieback",
+      "accuracy": "88.9%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting peanut crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_14",
+      "image": "default_leaf.jpg"
+    },
+    "rye_wilt": {
+      "name": "Rye Wilt",
+      "accuracy": "97.6%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rye crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized wilt characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_38",
+      "image": "default_leaf.jpg"
+    },
+    "sorghum_mildew": {
+      "name": "Sorghum Mildew",
+      "accuracy": "93.4%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sorghum crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized mildew characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_40",
+      "image": "default_leaf.jpg"
+    },
+    "rice_rust": {
+      "name": "Rice Rust",
+      "accuracy": "99.3%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting rice crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized rust characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_26",
+      "image": "default_leaf.jpg"
+    },
+    "soybean_dieback": {
+      "name": "Soybean Dieback",
+      "accuracy": "93.9%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting soybean crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_22",
+      "image": "default_leaf.jpg"
+    },
+    "soybean_rust": {
+      "name": "Soybean Rust",
+      "accuracy": "85.4%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting soybean crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized rust characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_38",
+      "image": "default_leaf.jpg"
+    },
+    "sorghum_dieback": {
+      "name": "Sorghum Dieback",
+      "accuracy": "85.1%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sorghum crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized dieback characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_21",
+      "image": "default_leaf.jpg"
+    },
+    "sorghum_smut": {
+      "name": "Sorghum Smut",
+      "accuracy": "90.8%",
+      "causes": "Often caused by localized fungal or bacterial pathogens affecting sorghum crops.",
+      "symptoms": "Typical symptoms include irregular leaf markings, reduced yield, and generalized smut characteristics.",
+      "treatment": "Apply appropriate crop-specific targeted treatments.",
+      "prevention": "Maintain soil health, ensure proper crop rotation, and use resistant strains.",
+      "recommended_fertilizer_id": "f_49",
+      "image": "default_leaf.jpg"
+    }
+  }
+}

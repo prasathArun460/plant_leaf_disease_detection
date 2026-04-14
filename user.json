@@ -1,0 +1,32 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "password123",
+    "email": "prasatharun460@gmail.com"
+  },
+  "user2": {
+    "username": "Arun",
+    "password": "12345",
+    "email": "Arun@example.com"
+  },
+  "user3": {
+    "username": "Arun",
+    "password": "12345",
+    "email": "Arun@example.com"
+  },
+  "user4": {
+    "username": "Arun",
+    "password": "12345",
+    "email": "Arun@example.com"
+  },
+  "user5": {
+    "username": "Arun",
+    "password": "12345",
+    "email": "Arun@example.com"
+  },
+  "user6": {
+    "username": "PRASATHARUN",
+    "password": "1234",
+    "email": "PRASATHARUN@example.com"
+  }
+}

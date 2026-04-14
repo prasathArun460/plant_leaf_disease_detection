@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Plant Health{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Global Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="brand-icon">
+            <span style="color: var(--text-primary); font-weight: 800; font-size: 1.5rem; letter-spacing: 2px;">PLANT HEALTH</span>
+        </div>
+        <ul class="nav-links">
+            <li><button id="theme-toggle" class="btn-outline" style="padding: 0.5rem; border-radius: 50%; width: 40px; height: 40px;"><i class="fas fa-moon"></i></button></li>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('fertilizers') }}">Medicines & Fertilizers</a></li>
+            <li><a href="{{ url_for('diagnosis') }}">Diagnosis</a></li>
+            <li><a href="{{ url_for('help_page') }}">Help</a></li>
+            {% if session.get('user') %}
+                <li><a href="{{ url_for('admin') }}">Admin</a></li>
+                <li><a href="{{ url_for('logout') }}" class="btn-solid">Logout ({{ session['user'] }})</a></li>
+            {% else %}
+                <li><a href="{{ url_for('login') }}" class="btn-solid">Login</a></li>
+            {% endif %}
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        {% block content %}{% endblock %}
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-container" id="chatbot-container">
+        <div class="chatbot-header" onclick="toggleChat()">
+            🤖 Plant Health Bot
+        </div>
+        <div class="chatbot-body" id="chatbot-body">
+            <div class="msg bot">Hello! Ask me about diseases, fertilizers, or soil.</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chat-input" placeholder="Type a message...">
+            <button onclick="sendMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script>
+        // Theme Toggle Logic
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const bodyTag = document.body;
+        
+        const currentTheme = localStorage.getItem('theme');
+        if(currentTheme === 'light') {
+            bodyTag.classList.add('light-mode');
+            themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            bodyTag.classList.toggle('light-mode');
+            let theme = 'dark';
+            if(bodyTag.classList.contains('light-mode')){
+                theme = 'light';
+                themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+            }
+            localStorage.setItem('theme', theme);
+        });
+
+        function toggleChat() {
+            const body = document.getElementById('chatbot-body');
+            const input = document.querySelector('.chatbot-input');
+            const isHidden = body.style.display === 'none';
+            body.style.display = isHidden ? 'flex' : 'none';
+            input.style.display = isHidden ? 'flex' : 'none';
+        }
+
+        // Open by default
+        document.addEventListener('DOMContentLoaded', () => {
+            const body = document.getElementById('chatbot-body');
+            const input = document.querySelector('.chatbot-input');
+            body.style.display = 'flex';
+            input.style.display = 'flex';
+        });
+        
+        async function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const msg = input.value;
+            if(!msg) return;
+            
+            const body = document.getElementById('chatbot-body');
+            body.innerHTML += `<div class="msg user">${msg}</div>`;
+            input.value = '';
+            
+            const response = await fetch('/api/chatbot', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({message: msg})
+            });
+            const data = await response.json();
+            body.innerHTML += `<div class="msg bot">${data.response}</div>`;
+            body.scrollTop = body.scrollHeight;
+        }
+    </script>
+</body>
+</html>

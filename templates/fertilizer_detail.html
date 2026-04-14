@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}{{ fertilizer.name }} - Details{% endblock %}
+
+{% block content %}
+<div class="page-container glass-panel">
+    <h1>{{ fertilizer.name }} details</h1>
+    
+    <div class="detail-grid">
+        <div class="image-preview">
+            <i class="fas fa-flask fa-8x" style="color: var(--accent-emerald);"></i>
+        </div>
+        <div class="info-side">
+            <div class="info-section">
+                <h2>Fertilizer Type: <span class="badge">{{ fertilizer.type }}</span></h2>
+                <p><strong>Description:</strong> {{ fertilizer.description }}</p>
+            </div>
+            
+            <div class="info-section">
+                <p><strong>Uses:</strong> {{ fertilizer.uses }}</p>
+            </div>
+
+            <div class="info-section">
+                <p><strong><i class="fas fa-balance-scale"></i> Application Rate:</strong> {{ fertilizer.application_rate }}</p>
+                <p><strong><i class="fas fa-clock"></i> Frequency:</strong> {{ fertilizer.frequency }}</p>
+            </div>
+            
+            <div class="info-section">
+                <h3>Compatible Plants:</h3>
+                <ul class="plant-list">
+                    {% for plant in fertilizer.applicable_plants %}
+                    <li><i class="fas fa-leaf"></i> {{ plant }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Fertilizers - Plant Health{% endblock %}
+
+{% block content %}
+<section class="hero-section" style="background-image: url('{{ url_for('static', filename='images/fertilizer_bg.png') }}'); height: 50vh;">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">Fertilizer Directory</h1>
+        <p class="hero-subtitle">Professional-grade plant nutrition and botanic health solutions.</p>
+    </div>
+</section>
+
+<div class="page-container glass-panel" style="margin-top: -60px; position:relative; z-index: 10;">
+    <div class="fertilizer-grid">
+        {% for id, f in fertilizers.items() %}
+        <a href="{{ url_for('fertilizer_detail', fert_id=id) }}" class="fertilizer-card hide-link">
+            <div class="fert-image">
+                <i class="fas fa-flask fa-4x" style="color: var(--accent-emerald);"></i>
+            </div>
+            <div class="fert-info">
+                <h3>{{ f.name }}</h3>
+                <span class="badge">{{ f.type }}</span>
+                <p>{{ f.description }}</p>
+            </div>
+        </a>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

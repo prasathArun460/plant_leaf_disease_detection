@@ -1,0 +1,941 @@
+{
+  "f_01": {
+    "name": "Orchard Health Plus",
+    "type": "Organic Fertilizer",
+    "description": "Rich in nitrogen and potassium to support fruit tree vitality and prevent nutrient deficiencies.",
+    "uses": "Increases fruit yield, improves leaf vigor, and strengthens tree trunk health.",
+    "applicable_plants": [
+      "Apple",
+      "Pear",
+      "Peach",
+      "Plum",
+      "Citrus"
+    ],
+    "image": "fert_orchard.jpg",
+    "application_rate": "2 lbs per 100 sq ft",
+    "frequency": "Once every 3 months during growing season"
+  },
+  "f_02": {
+    "name": "Tomato Tone",
+    "type": "Synthetic Fertilizer",
+    "description": "Formulated specifically for nightshades to prevent blossom end rot and maximize fruit production.",
+    "uses": "Boosts calcium uptake, promotes deep root health, and enhances tomato flavor.",
+    "applicable_plants": [
+      "Tomato",
+      "Pepper",
+      "Eggplant",
+      "Potato"
+    ],
+    "image": "fert_tomato.jpg",
+    "application_rate": "1 cup per plant",
+    "frequency": "Every 2-4 weeks during the growing season"
+  },
+  "f_03": {
+    "name": "GreenLeaf Magic",
+    "type": "Liquid Organic Fertilizer",
+    "description": "A high-nitrogen liquid fertilizer for fast absorption and vibrant green foliage.",
+    "uses": "Quickly corrects yellowing leaves and promotes lush vegetative growth.",
+    "applicable_plants": [
+      "Lettuce",
+      "Spinach",
+      "Kale",
+      "Herbs"
+    ],
+    "image": "fert_greenleaf.jpg",
+    "application_rate": "1 tbsp per gallon of water",
+    "frequency": "Every 2 weeks"
+  },
+  "f_04": {
+    "name": "Bloom Booster",
+    "type": "High Phosphorus Fertilizer",
+    "description": "Designed to trigger heavy blooming and large, vibrant flowers.",
+    "uses": "Increases the number of buds and lengthens the flowering period.",
+    "applicable_plants": [
+      "Roses",
+      "Lilies",
+      "Hibiscus",
+      "Petunias"
+    ],
+    "image": "fert_bloom.jpg",
+    "application_rate": "1/2 cup per 10 sq ft",
+    "frequency": "Once a month before and during bloom"
+  },
+  "f_05": {
+    "name": "Root Revive",
+    "type": "Mycorrhizal Inoculant",
+    "description": "Contains beneficial fungi that form a symbiotic relationship with plant roots.",
+    "uses": "Improves nutrient and water uptake, reduces transplant shock, and builds soil health.",
+    "applicable_plants": [
+      "Trees",
+      "Shrubs",
+      "Perennials",
+      "Transplants"
+    ],
+    "image": "fert_root.jpg",
+    "application_rate": "2 tsp per gallon of soil",
+    "frequency": "Once at planting or once per year"
+  },
+  "f_06": {
+    "name": "EcoBoost",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Corn",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_07": {
+    "name": "ProForce",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Apple",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_08": {
+    "name": "ZenTone",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Cherry",
+      "Soybean",
+      "Peach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_09": {
+    "name": "RootCure",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Blueberry",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_10": {
+    "name": "PurePlus",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Soybean",
+      "Peach",
+      "Tomato",
+      "Cherry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_11": {
+    "name": "PureMax",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Soybean",
+      "Grape",
+      "Citrus",
+      "Apple"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_12": {
+    "name": "NatureMax",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Potato",
+      "Peach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "4 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_13": {
+    "name": "GreenDefense",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Wheat",
+      "Peach",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_14": {
+    "name": "ZenVital",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Potato",
+      "Peach",
+      "Wheat",
+      "Pepper",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_15": {
+    "name": "LeafGuard",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Peach",
+      "Apple",
+      "Grape",
+      "Soybean",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_16": {
+    "name": "PureBlend",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Corn",
+      "Grape",
+      "Citrus",
+      "Pepper"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_17": {
+    "name": "ProForce",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Corn",
+      "Pepper",
+      "Cherry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_18": {
+    "name": "EcoPro",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Soybean",
+      "Apple",
+      "Potato",
+      "Citrus",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "4 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_19": {
+    "name": "ZenBoost",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Blueberry",
+      "Wheat",
+      "Strawberry",
+      "Apple"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_20": {
+    "name": "GreenBlend",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Pepper",
+      "Blueberry",
+      "Corn",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_21": {
+    "name": "YieldTone",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Blueberry",
+      "Corn",
+      "Pepper",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_22": {
+    "name": "VitaBoost",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Rice",
+      "Blueberry",
+      "Peach",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_23": {
+    "name": "ProMax",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Rice",
+      "Apple",
+      "Pepper",
+      "Corn",
+      "Wheat"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "4 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_24": {
+    "name": "MaxFood",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Pepper",
+      "Blueberry",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_25": {
+    "name": "PureDefense",
+    "type": "Root Stimulator",
+    "description": "Advanced root stimulator formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Apple",
+      "Grape",
+      "Blueberry",
+      "Rice",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_26": {
+    "name": "ProVital",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Citrus",
+      "Wheat"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_27": {
+    "name": "CropsGuard",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Pepper",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_28": {
+    "name": "HarvestElixir",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Blueberry",
+      "Cherry",
+      "Potato",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_29": {
+    "name": "RootDefense",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Cherry",
+      "Citrus",
+      "Tomato",
+      "Wheat",
+      "Apple"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_30": {
+    "name": "OptiPlus",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Pepper",
+      "Cherry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_31": {
+    "name": "GreenGrow",
+    "type": "Root Stimulator",
+    "description": "Advanced root stimulator formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Rice",
+      "Apple",
+      "Cherry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_32": {
+    "name": "BioElixir",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Blueberry",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_33": {
+    "name": "VitaMix",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Tomato",
+      "Corn",
+      "Potato",
+      "Rice",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_34": {
+    "name": "NatureForce",
+    "type": "Root Stimulator",
+    "description": "Advanced root stimulator formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Peach",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_35": {
+    "name": "OptiGuard",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Pepper",
+      "Rice",
+      "Corn",
+      "Tomato",
+      "Blueberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_36": {
+    "name": "CropsMax",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Apple",
+      "Soybean",
+      "Grape",
+      "Blueberry",
+      "Wheat"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_37": {
+    "name": "RootFood",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Wheat",
+      "Citrus",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_38": {
+    "name": "PurePro",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Strawberry",
+      "Blueberry",
+      "Apple",
+      "Tomato",
+      "Cherry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_39": {
+    "name": "CropsElixir",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Corn",
+      "Strawberry",
+      "Apple",
+      "Grape"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_40": {
+    "name": "GreenBlend",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Wheat",
+      "Pepper"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_41": {
+    "name": "FarmGrow",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Citrus",
+      "Pepper"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_42": {
+    "name": "NatureTone",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Wheat",
+      "Rice",
+      "Peach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_43": {
+    "name": "MaxGuard",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Rice",
+      "Peach",
+      "Tomato",
+      "Citrus",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_44": {
+    "name": "GreenBlend",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Apple",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_45": {
+    "name": "PlantElixir",
+    "type": "Fungicide",
+    "description": "Advanced fungicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Corn",
+      "Tomato",
+      "Peach",
+      "Strawberry",
+      "Blueberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_46": {
+    "name": "LeafPlus",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Soybean",
+      "Citrus",
+      "Corn",
+      "Grape",
+      "Blueberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_47": {
+    "name": "AgroShield",
+    "type": "Herbicide",
+    "description": "Advanced herbicide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Blueberry",
+      "Wheat",
+      "Citrus",
+      "Grape",
+      "Peach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_48": {
+    "name": "PureGuard",
+    "type": "Root Stimulator",
+    "description": "Advanced root stimulator formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Grape",
+      "Cherry",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_49": {
+    "name": "LeafBoost",
+    "type": "Insecticide",
+    "description": "Advanced insecticide formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Strawberry",
+      "Peach",
+      "Apple",
+      "Blueberry",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_50": {
+    "name": "ZenCure",
+    "type": "Organic Fertilizer",
+    "description": "Advanced organic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Peach",
+      "Corn"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_51": {
+    "name": "BioPlus",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Citrus",
+      "Blueberry",
+      "Strawberry",
+      "Potato"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "5 oz per gallon",
+    "frequency": "Every 1 weeks"
+  },
+  "f_52": {
+    "name": "PureTone",
+    "type": "Soil Conditioner",
+    "description": "Advanced soil conditioner formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Citrus",
+      "Potato"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "1 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_53": {
+    "name": "PlantForce",
+    "type": "Synthetic Fertilizer",
+    "description": "Advanced synthetic fertilizer formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Soybean",
+      "Strawberry",
+      "Wheat",
+      "Apple"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "3 oz per gallon",
+    "frequency": "Every 3 weeks"
+  },
+  "f_54": {
+    "name": "RootCure",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Pepper",
+      "Corn",
+      "Grape",
+      "Potato"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "4 oz per gallon",
+    "frequency": "Every 2 weeks"
+  },
+  "f_55": {
+    "name": "NutriCare",
+    "type": "Micronutrient Spray",
+    "description": "Advanced micronutrient spray formulated to provide optimal crop protection and enhancement.",
+    "uses": "Maintains overall plant vigor, stops common issues, and supports optimal yield for agricultural production.",
+    "applicable_plants": [
+      "Peach",
+      "Rice"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "2 oz per gallon",
+    "frequency": "Every 4 weeks"
+  },
+  "f_56": {
+    "name": "Neem Oil Extract",
+    "type": "Organic Insecticide",
+    "description": "Natural pesticide derived from neem tree seeds.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Tomato",
+      "Pepper",
+      "Rose",
+      "Citrus"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_57": {
+    "name": "Copper Fungicide Spray",
+    "type": "Fungicide",
+    "description": "Controls fungal diseases like early blight, powdery mildew, and rust.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Tomato",
+      "Apple",
+      "Grape",
+      "Peach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_58": {
+    "name": "Bone Meal 4-12-0",
+    "type": "Organic Fertilizer",
+    "description": "Excellent natural source of phosphorus and calcium.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Onion",
+      "Garlic",
+      "Carrot",
+      "Potato"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_59": {
+    "name": "Blood Meal 12-0-0",
+    "type": "Organic Fertilizer",
+    "description": "High-nitrogen source to quickly green up plants.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Corn",
+      "Lettuce",
+      "Spinach"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_60": {
+    "name": "Liquid Fish Emulsion",
+    "type": "Organic Fertilizer",
+    "description": "Fast-acting organic fertilizer for all-purpose use.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Tomato",
+      "Cucumber",
+      "Herbs"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_61": {
+    "name": "Insecticidal Soap",
+    "type": "Insecticide",
+    "description": "Effective against soft-bodied insects like aphids and mites.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Indoor Plants",
+      "Roses",
+      "Vegetables"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_62": {
+    "name": "Epsom Salt (Magnesium Sulfate)",
+    "type": "Micronutrient",
+    "description": "Provides a boost of magnesium to prevent yellowing.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Tomato",
+      "Pepper",
+      "Rose"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_63": {
+    "name": "Sulfur Dust",
+    "type": "Fungicide",
+    "description": "Controls powdery mildew and rust on various crops.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Grape",
+      "Apple",
+      "Strawberry"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  },
+  "f_64": {
+    "name": "Bacillus thuringiensis (Bt)",
+    "type": "Biopesticide",
+    "description": "Targeted biological control for caterpillar pests.",
+    "uses": "Targeted application for specific crop needs.",
+    "applicable_plants": [
+      "Cabbage",
+      "Broccoli",
+      "Tomato"
+    ],
+    "image": "fert_default.jpg",
+    "application_rate": "Follow package instructions",
+    "frequency": "As needed per label"
+  }
+}

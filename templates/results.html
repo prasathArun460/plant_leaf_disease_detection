@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Diagnosis Results - Plant Health{% endblock %}
+
+{% block content %}
+<div class="results-page">
+    <div class="results-grid glass-panel">
+        <div class="image-preview-container">
+            <div class="user-upload">
+                <p style="text-align:center; font-weight:600; margin-bottom: 0.5rem; color: var(--text-secondary);">Your Uploaded Leaf</p>
+                <img src="{{ url_for('static', filename=image_path) }}" alt="Analyzed Plant Image" style="width: 100%; border-radius: 15px; border: 2px solid var(--accent-emerald);">
+            </div>
+            
+            {% if disease.image %}
+            <div class="dataset-reference" style="margin-top: 1.5rem;">
+                <p style="text-align:center; font-weight:600; margin-bottom: 0.5rem; color: var(--accent-emerald);">Dataset Reference ({{ disease.name }})</p>
+                <img src="{{ url_for('static', filename='images/' + disease.image) }}" alt="Dataset Reference" style="width: 100%; border-radius: 15px; border: 1px dashed var(--accent-emerald); opacity: 0.9;">
+            </div>
+            {% endif %}
+        </div>
+        
+        <div class="diagnostic-info">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+                <h2>{{ disease.name }}</h2>
+                <div class="accuracy-badge">Accuracy: {{ disease.accuracy }}</div>
+            </div>
+
+            <div class="info-section">
+                <h3><i class="fas fa-microscope"></i> Causes:</h3>
+                <p>{{ disease.causes }}</p>
+            </div>
+
+            <div class="info-section">
+                <h3><i class="fas fa-virus"></i> Symptoms:</h3>
+                <p>{{ disease.symptoms }}</p>
+            </div>
+
+            <div class="info-section">
+                <h3><i class="fas fa-medkit"></i> Treatment:</h3>
+                <p>{{ disease.treatment }}</p>
+            </div>
+
+            <div class="info-section">
+                <h3><i class="fas fa-shield-alt"></i> Prevention:</h3>
+                <p>{{ disease.prevention }}</p>
+            </div>
+
+            <a href="{{ url_for('download_report', disease_id=disease.id) }}" class="download-btn"><i class="fas fa-file-pdf"></i> Download PDF Report</a>
+        </div>
+    </div>
+
+    <!-- Medicines Section -->
+    <div class="medicines-side-panel glass-panel">
+        <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--accent-emerald);">Recommended Treatments</h2>
+        <p style="margin-bottom: 2rem; color: var(--text-secondary); font-size: 0.9rem;">Select a treatment for detailed instructions.</p>
+        
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+            {% for id, details in medicines.items() %}
+            <a href="{{ url_for('fertilizer_detail', fert_id=id) }}" class="hide-link">
+                <div class="fertilizer-card" style="background: var(--bg-color); padding: 1.5rem; text-align: left; align-items: flex-start;">
+                    <h3 style="margin-bottom: 0.5rem;"><i class="fas fa-prescription-bottle-alt"></i> {{ details.name }}</h3>
+                    <span class="badge" style="font-size: 0.75rem;">{{ details.type }}</span>
+                    <p style="font-size: 0.85rem; margin-top: 1rem; color: var(--text-secondary);">{{ details.description[:80] }}...</p>
+                </div>
+            </a>
+            {% else %}
+            <p style="color: var(--text-secondary);">No specific treatments listed for this diagnosis.</p>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}

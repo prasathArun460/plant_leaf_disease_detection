@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+
+{% block title %}Diagnosis - Plant Health{% endblock %}
+
+{% block content %}
+<div class="page-container glass-panel" style="text-align: center;">
+    <h1>Plant Disease Diagnosis</h1>
+    <p>Upload a leaf image or use your camera to let the CNN model detect the disease.</p>
+    
+    <div class="diagnosis-container" style="max-width: 800px; margin: 0 auto; margin-top: 2rem;">
+        <!-- Camera / Upload Section -->
+        <div class="action-section glass-panel" style="padding: 2rem;">
+            <div id="camera-container" style="position: relative; width: 100%; border-radius: 15px; overflow: hidden; background: #000; aspect-ratio: 16/9; display: none; margin-bottom: 1rem;">
+                <video id="webcam" autoplay playsinline style="width: 100%; height: 100%; object-fit: cover;"></video>
+                <canvas id="canvas" style="display:none;"></canvas>
+            </div>
+
+            <div id="upload-placeholder" style="width: 100%; aspect-ratio: 16/9; border: 2px dashed var(--accent-emerald); border-radius: 15px; display: flex; flex-direction: column; align-items: center; justify-content: center; margin-bottom: 1rem; cursor: pointer; position: relative;" onclick="document.getElementById('file-upload').click()">
+                <i class="fas fa-image" style="font-size: 3rem; color: var(--accent-emerald); opacity: 0.5;"></i>
+                <p style="margin-top: 1rem; color: var(--text-secondary);">Click to Upload or Capture Image</p>
+                <div id="image-preview-diagnosis" style="display: none; width: 100%; height: 100%; position: absolute; top:0; left:0; border-radius: 15px; background-position: center; background-size: contain; background-repeat: no-repeat;"></div>
+            </div>
+
+            <div class="controls" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <button type="button" id="start-camera" class="cta-button" style="padding: 1rem 2rem;"><i class="fas fa-video"></i> Start Camera</button>
+                <button type="button" id="capture-photo" class="cta-button" style="padding: 1rem 2rem; display: none; background: #fff;"><i class="fas fa-camera"></i> Capture Photo</button>
+                
+                <form action="{{ url_for('predict') }}" method="POST" enctype="multipart/form-data" id="diagnosis-form">
+                    <input id="file-upload" type="file" name="file" accept=".jpg, .jpeg, image/jpeg" style="display:none;" onchange="previewImage(event)">
+                    <input type="hidden" name="camera_data" id="camera-data">
+                    <button type="submit" class="cta-button" style="padding: 1rem 3rem;">Diagnose Image</button>
+                </form>
+            </div>
+            <p id="file-status" style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">No image selected</p>
+        </div>
+
+        <!-- Medicine / Reference Data at Bottom -->
+        <div class="medicine-data-section glass-panel" style="margin-top: 3rem; padding: 2.5rem; text-align: left;">
+            <h2 style="margin-bottom: 1.5rem; color: var(--accent-emerald); display: flex; align-items: center; gap: 1rem;">
+                <i class="fas fa-pills"></i> Plant Medicine & Reference Data
+            </h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                {% for id, disease in diseases.items() %}
+                <div class="medicine-card" style="background: rgba(255,255,255,0.03); border: 1px solid var(--glass-border); padding: 1.5rem; border-radius: 18px; transition: 0.3s; cursor: pointer;" onclick="location.href='/disease/{{ id }}'">
+                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <img src="{{ url_for('static', filename='images/' + disease.image) }}" style="width: 80px; height: 80px; border-radius: 12px; object-fit: cover; border: 1px solid var(--accent-emerald);" onerror="this.src='{{ url_for('static', filename='images/hero.png') }}';">
+                        <div>
+                            <h4 style="color: var(--text-primary); margin-bottom: 0.5rem;">{{ disease.name }}</h4>
+                            <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4;">{{ disease.treatment[:80] }}...</p>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const video = document.getElementById('webcam');
+    const canvas = document.getElementById('canvas');
+    const cameraContainer = document.getElementById('camera-container');
+    const uploadPlaceholder = document.getElementById('upload-placeholder');
+    const startBtn = document.getElementById('start-camera');
+    const captureBtn = document.getElementById('capture-photo');
+    const cameraDataInput = document.getElementById('camera-data');
+    const statusText = document.getElementById('file-status');
+    const previewDiv = document.getElementById('image-preview-diagnosis');
+
+    let stream;
+
+    startBtn.addEventListener('click', async () => {
+        try {
+            stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } });
+            video.srcObject = stream;
+            cameraContainer.style.display = 'block';
+            uploadPlaceholder.style.display = 'none';
+            captureBtn.style.display = 'inline-block';
+            startBtn.style.display = 'none';
+        } catch (err) {
+            statusText.textContent = "Camera access denied or not available.";
+            statusText.style.color = "#ff4d4d";
+        }
+    });
+
+    captureBtn.addEventListener('click', () => {
+        const context = canvas.getContext('2d');
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        context.drawImage(video, 0, 0, canvas.width, canvas.height);
+        
+        const dataURL = canvas.toDataURL('image/jpeg');
+        cameraDataInput.value = dataURL;
+        
+        // Stop stream
+        if(stream) {
+            stream.getTracks().forEach(track => track.stop());
+        }
+        
+        // Show preview
+        cameraContainer.style.display = 'none';
+        uploadPlaceholder.style.display = 'flex';
+        previewDiv.style.backgroundImage = `url(${dataURL})`;
+        previewDiv.style.backgroundSize = 'cover';
+        previewDiv.style.display = 'block';
+        captureBtn.style.display = 'none';
+        startBtn.style.display = 'inline-block';
+        statusText.style.color = "var(--text-secondary)";
+        statusText.textContent = "Photo captured!";
+    });
+
+    function previewImage(event) {
+        const file = event.target.files[0];
+        if (!file) return;
+        
+        const validTypes = ['image/jpeg', 'image/jpg'];
+        const isJpg = validTypes.includes(file.type) || file.name.toLowerCase().endsWith('.jpg') || file.name.toLowerCase().endsWith('.jpeg');
+        
+        if (!isJpg) {
+            statusText.textContent = "we can't accept that format";
+            statusText.style.color = "#ff4d4d"; // Red color for error
+            event.target.value = ''; // Clear file input
+            previewDiv.style.display = 'none';
+            return;
+        }
+
+        // Reset to normal text style if valid
+        statusText.style.color = "var(--text-secondary)";
+
+        const reader = new FileReader();
+        reader.onload = function() {
+            previewDiv.style.backgroundImage = `url(${reader.result})`;
+            previewDiv.style.backgroundSize = 'cover';
+            previewDiv.style.display = 'block';
+            statusText.textContent = file.name;
+            cameraDataInput.value = ""; // Clear camera data if file is picked
+        }
+        reader.readAsDataURL(file);
+    }
+</script>
+{% endblock %}

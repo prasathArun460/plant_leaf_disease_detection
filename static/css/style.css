@@ -1,0 +1,265 @@
+:root {
+    /* Dark Mode (Default) */
+    --bg-color: #0b0f19;
+    --text-primary: #f0f6fc;
+    --text-secondary: #8b949e;
+    --accent-emerald: #10b981;
+    --accent-glow: rgba(16, 185, 129, 0.4);
+    --glass-bg: rgba(22, 27, 34, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --card-bg: rgba(0,0,0,0.2);
+}
+
+body.light-mode {
+    /* Light Mode */
+    --bg-color: #f8fafc;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --accent-emerald: #059669;
+    --accent-glow: rgba(5, 150, 105, 0.2);
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(0, 0, 0, 0.1);
+    --card-bg: rgba(255, 255, 255, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    overflow-x: hidden;
+}
+
+.main-container {
+    padding-top: 100px;
+    min-height: calc(100vh - 100px);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--glass-border);
+    background: rgba(11, 15, 25, 0.5);
+}
+
+.logo { display: flex; align-items: center; gap: 1rem; }
+.brand-icon { width: 40px; height: 40px; border-radius: 8px; box-shadow: 0 4px 15px var(--accent-glow); }
+
+.nav-links { list-style: none; display: flex; gap: 2rem; align-items: center;}
+.nav-links a { text-decoration: none; color: var(--text-primary); font-weight: 600; transition: color 0.3s; }
+.nav-links a:hover { color: var(--accent-emerald); }
+
+.btn-solid { background: var(--accent-emerald); color: #000 !important; padding: 0.5rem 1.5rem; border-radius: 50px; }
+.btn-outline { background: transparent; color: var(--accent-emerald) !important; border: 2px solid var(--accent-emerald); padding: 0.5rem 1.5rem; border-radius: 50px; }
+
+/* Global components */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 3rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Home / Hero */
+.hero-section {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -100px; /* pull up under navbar */
+}
+.hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(11, 15, 25, 0.6) 0%, rgba(11, 15, 25, 0.2) 100%);
+}
+
+body.light-mode .hero-overlay {
+    background: linear-gradient(135deg, rgba(248, 250, 252, 0.6) 0%, rgba(248, 250, 252, 0.2) 100%);
+}
+
+.search-container {
+    position: relative; z-index: 10;
+    display: flex; width: 100%; max-width: 600px; gap: 1rem;
+}
+
+.global-search {
+    flex: 1; padding: 1rem 2rem; border-radius: 50px; border: none;
+    background: var(--glass-bg); backdrop-filter: blur(10px);
+    color: var(--text-primary); font-size: 1.1rem;
+    outline: none; transition: background 0.3s;
+}
+.global-search:focus { background: rgba(255,255,255,0.2); }
+.search-btn { padding: 1rem 1.5rem; border-radius: 50px; border: none; background: var(--accent-emerald); color: #000; cursor: pointer;}
+
+/* Disease Showcase */
+.disease-showcase { padding: 4rem; text-align: center; }
+.disease-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+.disease-card { padding: 2rem; background: var(--glass-bg); border-radius: 20px; transition: transform 0.3s; }
+.disease-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px var(--accent-glow); }
+.card-img-placeholder { color: var(--accent-emerald); margin-bottom: 1rem; }
+
+/* Layouts */
+.page-container { max-width: 1000px; margin: 2rem auto; text-align: center; }
+.subtitle { color: var(--text-secondary); margin-bottom: 2rem;}
+
+/* Fertilizers Grid */
+.fertilizer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;}
+.fertilizer-card { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 2rem; background: var(--card-bg); border-radius: 20px; border: 1px solid var(--glass-border); transition: 0.3s;}
+.fertilizer-card:hover { border-color: var(--accent-emerald); box-shadow: 0 10px 30px var(--accent-glow); transform: translateY(-3px); }
+.hide-link { text-decoration: none; color: inherit; }
+.badge { display: inline-block; padding: 0.2rem 1rem; background: var(--accent-glow); border-radius: 20px; margin: 0.5rem 0; color: var(--text-primary); font-weight: 600;}
+
+/* Details page */
+.detail-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; text-align: left; align-items: center; margin-top: 2rem;}
+.plant-list { list-style: none; display: flex; gap: 1rem; margin-top: 1rem; flex-wrap: wrap;}
+.plant-list li { background: rgba(16, 185, 129, 0.1); padding: 0.5rem 1rem; border-radius: 10px; color: var(--accent-emerald);}
+
+/* Upload forms */
+.upload-form { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.custom-file-upload { border: 2px dashed var(--accent-emerald); padding: 2rem; border-radius: 15px; cursor: pointer; color: var(--accent-emerald); display: flex; flex-direction: column; align-items: center; gap: 1rem;}
+input[type="file"] { display: none; }
+.file-name-display { color: var(--text-secondary); }
+.cta-button { background: var(--accent-emerald); color: #000; padding: 1rem 3rem; border: none; border-radius: 50px; font-weight: 800; cursor: pointer; transition: 0.3s; }
+.cta-button:hover { transform: scale(1.05); }
+
+/* Login */
+.login-container { max-width: 400px; margin: 5rem auto; text-align: center;}
+.login-form { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem;}
+.login-form input { padding: 1rem; border-radius: 10px; border: 1px solid var(--glass-border); background: var(--glass-bg); color: var(--text-primary); }
+
+/* Contact */
+.contact-card { background: var(--card-bg); padding: 3rem; border-radius: 20px; margin-top: 2rem;}
+.email-link { font-size: 1.5rem; color: var(--accent-emerald); text-decoration: none; font-weight: 800;}
+
+/* Results & Accuracy badge */
+.accuracy-badge { background: #10b981; color: #000; padding: 0.5rem 1rem; border-radius: 50px; font-weight: 800;}
+.info-section { margin-top: 1.5rem; }
+.info-section h3 { color: var(--text-secondary); font-size: 1.1rem; }
+.info-section p { color: var(--text-primary); line-height: 1.5; margin-top: 0.5rem; }
+.results-page { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 3rem; min-height: 80vh; padding: 2rem; }
+.results-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; max-width: 900px; text-align: left; }
+.medicines-side-panel { flex: 1; min-width: 300px; max-width: 450px; text-align: left; }
+.download-btn { display: inline-block; margin-top: 2rem; text-decoration: none; border: 2px solid var(--accent-emerald); padding: 0.8rem 2rem; border-radius: 50px; color: var(--accent-emerald); }
+.download-btn:hover { background: var(--accent-emerald); color: #000; }
+
+/* Chatbot Widget */
+.chatbot-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 350px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 2000;
+}
+.chatbot-header {
+    background: var(--accent-emerald);
+    color: #000;
+    padding: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-align: center;
+}
+.chatbot-body {
+    height: 300px;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    overflow-y: auto;
+}
+.msg { padding: 0.8rem 1rem; border-radius: 15px; max-width: 80%; }
+.bot { background: rgba(16, 185, 129, 0.1); color: var(--text-primary); align-self: flex-start; border-bottom-left-radius: 0; }
+.user { background: var(--accent-emerald); color: #000; align-self: flex-end; border-bottom-right-radius: 0; }
+.chatbot-input {
+    display: flex;
+    padding: 1rem;
+    border-top: 1px solid var(--glass-border);
+}
+.chatbot-input input {
+    flex: 1; padding: 0.5rem; border: none; background: transparent; color: var(--text-primary); outline: none;
+}
+.chatbot-input button {
+    background: none; border: none; color: var(--accent-emerald); font-size: 1.2rem; cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .disease-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .fertilizer-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+    .glass-panel { padding: 2rem; }
+    .navbar { padding: 1.5rem 2rem; }
+}
+
+@media (max-width: 768px) {
+    /* Navbar adjustments */
+    .navbar {
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+    
+    /* Hero Section */
+    .hero-title { font-size: 2.2rem; line-height: 1.2; }
+    .hero-subtitle { font-size: 1rem; margin-bottom: 1.5rem; }
+    .global-search { padding: 0.8rem 1.5rem; font-size: 1rem; }
+    .search-btn { padding: 0.8rem 1.2rem; }
+    
+    /* Layouts and Grids */
+    .main-container { padding-top: 160px; }
+    .detail-grid, .results-grid { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 1rem;}
+    .glass-panel { padding: 1.5rem; }
+    
+    /* Pages / Cards */
+    .disease-showcase { padding: 2rem 1rem; }
+    .disease-card, .fertilizer-card { padding: 1.5rem; }
+    
+    /* Chatbot */
+    .chatbot-container { width: 90%; bottom: 10px; right: 5%; left: 5%; }
+}
+
+@media (max-width: 480px) {
+    /* Micro Mobile Adjustments */
+    .nav-links { gap: 0.5rem; }
+    .nav-links a, .btn-solid, .btn-outline { font-size: 0.8rem; padding: 0.4rem 1rem; }
+    
+    .hero-title { font-size: 1.8rem; }
+    .hero-section, .page-container { margin: 1rem 0.5rem; }
+    
+    .glass-panel { padding: 1rem; border-radius: 16px; margin: 0; }
+    .main-container { padding-top: 180px; }
+    
+    .search-container { flex-direction: column; gap: 0.5rem; }
+    .global-search { width: 100%; border-radius: 15px; }
+    .search-btn { width: 100%; border-radius: 15px; }
+}

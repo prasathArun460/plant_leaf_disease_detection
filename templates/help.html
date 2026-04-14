@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Help & Contact - Plant Health{% endblock %}
+
+{% block content %}
+<div class="page-container glass-panel">
+    <h1>Help & Support</h1>
+    <p>If you encounter any issues with the anti-gravity dashboard, CNN diagnostic modules, or have inquiries regarding botanical data, please contact the administrator.</p>
+
+    {% if success %}
+    <div class="success-alert" style="background: rgba(16, 185, 129, 0.2); padding: 1.5rem; border-radius: 15px; border: 1px solid var(--accent-emerald); margin: 2rem 0;">
+        <i class="fas fa-check-circle" style="color: var(--accent-emerald);"></i> 
+        <strong>Message Sent!</strong> We will get back to you at <strong>prasatharun460@gmail.com</strong> soon.
+    </div>
+    {% endif %}
+
+    <div class="contact-card">
+        <i class="fas fa-envelope fa-3x" style="color: var(--accent-emerald);"></i>
+        <h2>Contact Support</h2>
+        <p>Send an email regarding any issues:</p>
+        
+        <form action="{{ url_for('help_page') }}" method="POST" class="help-form" style="display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">
+            <input type="email" name="email" placeholder="Your Email Address" required style="padding: 1rem; border-radius: 10px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.5); color: #fff;">
+            <textarea name="description" placeholder="Describe your issue or feedback here..." required rows="5" style="padding: 1rem; border-radius: 10px; border: 1px solid var(--glass-border); background: rgba(0,0,0,0.5); color: #fff; font-family: inherit;"></textarea>
+            <button type="submit" class="btn-solid">Send Message</button>
+        </form>
+    </div>
+</div>
+{% endblock %}
